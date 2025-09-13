@@ -1,0 +1,55 @@
+<div class="gift" onclick="openGift()">
+  🎁
+</div>
+
+<div class="message" id="msg">
+  🎉 Happy Birthday 🎉
+</div>
+
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: pink;
+    margin: 0;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+  }
+
+  .gift {
+    font-size: 100px;
+    cursor: pointer;
+    transition: transform 0.5s;
+  }
+
+  .gift.opened {
+    transform: scale(0); /* hides the gift */
+  }
+
+  .message {
+    margin-top: 20px;
+    font-size: 40px;
+    font-weight: bold;
+    color: purple;
+    display: none; 
+  }
+
+  .show {
+    display: block;
+    animation: fadeIn 1s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.5); }
+    to   { opacity: 1; transform: scale(1); }
+  }
+</style>
+
+<script>
+  function openGift() {
+    document.querySelector('.gift').classList.add('opened');
+    document.getElementById('msg').classList.add('show');
+  }
+</script>

@@ -1,0 +1,23 @@
+img {
+  display: block;      
+  margin: 0 auto;   
+  size: 50px;   
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;     
+  height: 100vh;           
+}
+
+img {
+  cursor: pointer;
+}
+img {
+  display: block;
+  margin: 0 auto;   
+  width: 50%;       
+  height: auto;     
+  cursor: pointer;  
+}
+
